@@ -1,0 +1,53 @@
+{
+  "evaluation_date": "2025-09-13T11:32:51.556908",
+  "basic_knowledge_test": [
+    {
+      "question": "加齢黄斑変性症の診断基準について説明してください",
+      "status": "error",
+      "error": "HTTP 404"
+    },
+    {
+      "question": "緑内障の視野検査での典型的な所見を教えてください",
+      "status": "error",
+      "error": "HTTP 404"
+    },
+    {
+      "question": "糖尿病網膜症の病期分類について説明してください",
+      "status": "error",
+      "error": "HTTP 404"
+    },
+    {
+      "question": "OCT検査で網膜剥離を診断する際のポイントは何ですか",
+      "status": "error",
+      "error": "HTTP 404"
+    },
+    {
+      "question": "抗VEGF治療の適応と副作用について教えてください",
+      "status": "error",
+      "error": "HTTP 404"
+    }
+  ],
+  "image_diagnosis_test": [
+    {
+      "scenario": "OCT画像で脈絡膜新生血管を疑う所見があります",
+      "status": "error",
+      "error": "HTTP 404"
+    },
+    {
+      "scenario": "HFA視野検査で上方視野に弓状暗点を認めます",
+      "status": "error",
+      "error": "HTTP 404"
+    },
+    {
+      "scenario": "眼底写真で視神経乳頭陥凹の拡大を認めます",
+      "status": "error",
+      "error": "HTTP 404"
+    }
+  ],
+  "summary": {
+    "basic_test_count": 5,
+    "basic_success_count": 0,
+    "image_test_count": 3,
+    "image_success_count": 0
+  }
+}

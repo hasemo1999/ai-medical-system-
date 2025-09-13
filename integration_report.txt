@@ -1,0 +1,53 @@
+
+====================================================
+🏥 AI Medical System 統合レポート
+====================================================
+生成日時: 2025-09-12 22:27:52
+ベースディレクトリ: C:\Users\bnr39\OneDrive\AI_Medical_System
+
+=== システム構成 ===
+OCR_Engine: 0.00GB (36ファイル)
+AI_Learning: 0.93GB (397ファイル)
+Data: 6.39GB (728ファイル)
+Diagnosis: 53.38GB (19276ファイル)
+合計サイズ: 60.70GB (期待値: 60.7GB)
+
+=== 読み込み済みコンポーネント ===
+medical_ocr: 読み込み完了
+oct_topcon: 読み込み完了
+hfa_aimo: 読み込み完了
+marugoto: 読み込み完了
+ai_scripts: 60スクリプト
+dinov2_features: 1ファイル
+latest_files: 6ファイル
+data_診断入力: 48ファイル
+data_学習AI: 64ファイル
+data_OCR抽出: 2ファイル
+data_データ統合: 4ファイル
+oct2017_dataset: 0ファイル
+guideline_pdfs: 67ファイル
+clinical_oct: 1ファイル
+ophthalmology_ai: 5ファイル
+
+=== パス確認結果 ===
+✅ OCR_Engine
+✅ AI_Learning
+✅ Data
+✅ Diagnosis
+✅ file_medical_ocr
+✅ file_oct_topcon
+✅ file_ai_learning_main
+✅ file_dinov2_features
+✅ file_diagnosis_input
+✅ file_ai_learning_data
+✅ file_ocr_extraction
+✅ file_data_integration
+✅ file_textbook_data
+✅ file_clinical_oct
+✅ file_ophthalmology_ai
+
+=== 推奨アクション ===
+✅ システムは正常に統合されています
+✅ パス構造が整理されています  
+✅ 重複ファイルが解消されています
+🚀 pipeline_integrator.py は正常に動作するはずです

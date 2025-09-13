@@ -1,0 +1,28 @@
+{
+  "system_info": {
+    "created_at": "2025-09-12T23:18:49.971288",
+    "scan_time": "2025-09-12 23:18:49"
+  },
+  "usb_drives": [],
+  "current_paths": {
+    "karute_folder": null,
+    "diagnosis_folder": null,
+    "ai_medical_system": "C:\\Users\\bnr39\\OneDrive\\AI_Medical_System"
+  },
+  "patient_folders": {},
+  "auto_detection_rules": {
+    "karute_folder_name": "karute",
+    "diagnosis_confirmed_keywords": [
+      "確定",
+      "診断済",
+      "confirmed",
+      "result"
+    ],
+    "patient_folder_patterns": [
+      "患者*",
+      "patient*",
+      "PT*",
+      "[0-9][0-9][0-9][0-9][0-9][0-9]"
+    ]
+  }
+}
